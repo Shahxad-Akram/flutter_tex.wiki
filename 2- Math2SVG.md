@@ -1,4 +1,3 @@
-### Math2SVG
 A high-performance, pure Flutter solution for displaying mathematical notations. It accurately parses TeX expressions and renders them as resolution-independent SVGs via the [flutter_svg](https://pub.dev/packages/flutter_svg) library.
 
 - **Pure Flutter**: Ensures seamless integration and optimal performance within your Flutter project.

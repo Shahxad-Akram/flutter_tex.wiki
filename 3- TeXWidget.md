@@ -1,4 +1,3 @@
-### TeXWidget
 A simple but a powerful pure Flutter widget based on `Math2SVG`. See [TeXWidget Example](https://github.com/Shahxad-Akram/flutter_tex/blob/main/example/lib/tex_widget_example.dart) for more details:
 
 ```dart
